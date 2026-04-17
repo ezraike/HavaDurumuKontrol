@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Yeni Profil",
+    "Projects": [
+      {
+        "Path": "..\\WeatherApi\\WeatherApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\WeatherUI\\WeatherUI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

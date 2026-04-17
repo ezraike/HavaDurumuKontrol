@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\HavaDurumuKontrol\\HavaDurumuKontrol\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89ACA472-697C-44E3-C5AD-7885CFACD29B}|..\\WeatherApi\\WeatherApi.csproj|c:\\havadurumukontrol\\weatherapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89ACA472-697C-44E3-C5AD-7885CFACD29B}|..\\WeatherApi\\WeatherApi.csproj|c:\\havadurumukontrol\\weatherapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89ACA472-697C-44E3-C5AD-7885CFACD29B}|..\\WeatherApi\\WeatherApi.csproj|c:\\havadurumukontrol\\weatherapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89ACA472-697C-44E3-C5AD-7885CFACD29B}|..\\WeatherApi\\WeatherApi.csproj|c:\\havadurumukontrol\\weatherapi\\weatherapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\HavaDurumuKontrol\\WeatherApi\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\WeatherApi\\appsettings.json",
+              "ToolTip": "C:\\HavaDurumuKontrol\\WeatherApi\\appsettings.json",
+              "RelativeToolTip": "..\\WeatherApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T05:30:09.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\HavaDurumuKontrol\\WeatherApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "..\\WeatherApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\HavaDurumuKontrol\\WeatherApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "..\\WeatherApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T05:29:56.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\HavaDurumuKontrol\\WeatherApi\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "..\\WeatherApi\\appsettings.Development.json",
+              "ToolTip": "C:\\HavaDurumuKontrol\\WeatherApi\\appsettings.Development.json",
+              "RelativeToolTip": "..\\WeatherApi\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T05:29:50.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherApi.csproj",
+              "DocumentMoniker": "C:\\HavaDurumuKontrol\\WeatherApi\\WeatherApi.csproj",
+              "RelativeDocumentMoniker": "..\\WeatherApi\\WeatherApi.csproj",
+              "ToolTip": "C:\\HavaDurumuKontrol\\WeatherApi\\WeatherApi.csproj",
+              "RelativeToolTip": "..\\WeatherApi\\WeatherApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T05:19:03.993Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

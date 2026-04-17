@@ -1,0 +1,57 @@
+﻿@page "/weather"
+@inject HttpClient Http
+
+<h3>Hava Durumu</h3>
+
+<input @bind="city" placeholder="Şehir" />
+<input @bind="lat" placeholder="Lat" />
+<input @bind="lon" placeholder="Lon" />
+
+<button @onclick="GetWeather">Getir</button>
+
+<h4>@result</h4>
+
+<hr />
+
+<h3>Kayıtlı Veriler</h3>
+
+<ul>
+    @foreach (var item in list)
+    {
+        <li>@item.cityName - @item.temperature °C</li>
+    }
+</ul>
+
+@code {
+    string city;
+    string lat;
+    string lon;
+    string result = "";
+
+    List<WeatherDto> list = new();
+
+    async Task GetWeather()
+    {
+        var url = $"api/weather?city={city}&lat={lat}&lon={lon}";
+        var res = await Http.PostAsync(url, null);
+
+        result = await res.Content.ReadAsStringAsync();
+        await Load();
+    }
+
+    async Task Load()
+    {
+        list = await Http.GetFromJsonAsync<List<WeatherDto>>("api/weather");
+    }
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Load();
+    }
+
+    public class WeatherDto
+    {
+        public string cityName { get; set; }
+        public double temperature { get; set; }
+    }
+}
